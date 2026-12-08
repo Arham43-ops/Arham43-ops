@@ -13,6 +13,6 @@
 </div><img src="assets/divider-blue.svg" alt="" width="100%">
 
 <div align="center">
-  <img src="assets/connect.svg" alt="Connect with Arham on GitHub, LeetCode, LinkedIn and Portfolio" width="100%">
+  <img src="assets/connecty.svg" alt="Connect with Arham on GitHub, LeetCode, LinkedIn and Portfolio" width="100%">
 </div>
 
