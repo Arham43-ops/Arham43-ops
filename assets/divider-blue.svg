@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 24" width="1280" height="24" role="img" aria-label="Section divider">
+<style>.c{transform:translateX(700px);animation:run 7s cubic-bezier(.65,0,.35,1) infinite}@keyframes run{0%{transform:translateX(-40px)}70%,100%{transform:translateX(1320px)}}.k{animation:blink 7s ease-in-out infinite}@keyframes blink{0%,100%{opacity:.35}50%{opacity:1}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs>
+<linearGradient id="r" x1="0" x2="1280" y1="0" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#8a857d" stop-opacity="0"/><stop offset=".12" stop-color="#8a857d" stop-opacity=".55"/><stop offset=".88" stop-color="#8a857d" stop-opacity=".55"/><stop offset="1" stop-color="#8a857d" stop-opacity="0"/></linearGradient>
+<linearGradient id="t" x1="-220" x2="0" y1="0" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#3b82f6" stop-opacity="0"/><stop offset="1" stop-color="#3b82f6"/></linearGradient>
+</defs>
+<path d="M0 12.5H1280" stroke="url(#r)" stroke-width="1"/>
+<g class="c"><path d="M-220 12.5H0" stroke="url(#t)" stroke-width="1.5"/><circle cx="0" cy="12.5" r="3" fill="#3b82f6"/><circle cx="0" cy="12.5" r="7" fill="#3b82f6" fill-opacity=".18"/></g>
+<g fill="#8a857d"><circle class="k" cx="640" cy="12.5" r="2"/></g>
+</svg>
