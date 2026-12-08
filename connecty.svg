@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1200" height="230" viewBox="0 0 1200 230"
+     role="img" aria-labelledby="title desc">
+  <title id="title">Find Arham online</title>
+  <desc id="desc">Electric-blue social links for GitHub, LeetCode, LinkedIn, and portfolio.</desc>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="0.55" stop-color="#0a1020"/>
+      <stop offset="1" stop-color="#101a32"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2563eb" stop-opacity=".9"/>
+      <stop offset=".5" stop-color="#60a5fa" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#2563eb" stop-opacity=".9"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#60a5fa"/>
+      <stop offset="1" stop-color="#2563eb"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#60a5fa" opacity=".15"/>
+    </pattern>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="228" rx="22" fill="url(#bg)" stroke="#263754" stroke-width="1.5"/>
+  <rect x="2" y="2" width="1196" height="226" rx="21" fill="url(#dots)"/>
+  <path d="M26 1H1174" stroke="url(#edge)" stroke-width="2" opacity=".9"/>
+  <circle cx="48" cy="36" r="2.5" fill="#60a5fa" filter="url(#glow)"/>
+  <circle cx="1152" cy="194" r="3" fill="#3b82f6" filter="url(#glow)"/>
+
+  <text x="54" y="58" fill="#93a4bd" font-family="Inter,Segoe UI,Arial,sans-serif"
+        font-size="12" font-weight="700" letter-spacing="3">LET'S CONNECT</text>
+  <text x="54" y="94" fill="#f1f5f9" font-family="Inter,Segoe UI,Arial,sans-serif"
+        font-size="28" font-weight="750" letter-spacing="-.7">Find me online</text>
+  <path d="M54 111H1146" stroke="#263754" stroke-width="1"/>
+
+  <!-- GitHub -->
+  <a href="https://github.com/Arham43-ops" target="_blank" rel="noopener noreferrer"
+     aria-label="Visit Arham on GitHub">
+    <g>
+      <rect x="54" y="132" width="260" height="70" rx="13" fill="#101d33" stroke="#29466f"/>
+      <rect x="54" y="132" width="260" height="70" rx="13" fill="none" stroke="#3b82f6" stroke-opacity=".28"/>
+      <circle cx="91" cy="167" r="22" fill="#142d51"/>
+      <path d="M91 150.5a16.5 16.5 0 0 0-5.22 32.15c.83.15 1.13-.36 1.13-.8v-3.1c-4.61 1-5.58-1.96-5.58-1.96-.75-1.91-1.84-2.42-1.84-2.42-1.5-1.03.11-1.01.11-1.01 1.66.12 2.53 1.7 2.53 1.7 1.48 2.53 3.88 1.8 4.83 1.38.15-1.07.58-1.8 1.05-2.22-3.68-.42-7.55-1.84-7.55-8.18 0-1.81.65-3.29 1.7-4.45-.17-.42-.74-2.11.16-4.4 0 0 1.39-.45 4.54 1.7a15.8 15.8 0 0 1 8.26 0c3.15-2.15 4.53-1.7 4.53-1.7.9 2.29.34 3.98.17 4.4 1.06 1.16 1.69 2.64 1.69 4.45 0 6.36-3.87 7.75-7.56 8.16.6.52 1.13 1.53 1.13 3.08v4.57c0 .45.3.96 1.14.8A16.5 16.5 0 0 0 91 150.5Z"
+            fill="#60a5fa" transform="translate(0 0)"/>
+      <text x="127" y="163" fill="#f1f5f9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="16" font-weight="700">GitHub</text>
+      <text x="127" y="183" fill="#8fa3c0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11">Code · Projects · Open source</text>
+      <path d="M286 162l7 5-7 5" fill="none" stroke="#60a5fa" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </a>
+
+  <!-- LeetCode -->
+  <a href="https://leetcode.com/" target="_blank" rel="noopener noreferrer"
+     aria-label="Visit LeetCode">
+    <g>
+      <rect x="340" y="132" width="260" height="70" rx="13" fill="#101d33" stroke="#29466f"/>
+      <circle cx="377" cy="167" r="22" fill="#142d51"/>
+      <path d="M372 155l-9 12 9 12M383 155l9 12-9 12" fill="none" stroke="#60a5fa" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M375 167h8" stroke="#f59e0b" stroke-width="2.8" stroke-linecap="round"/>
+      <text x="413" y="163" fill="#f1f5f9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="16" font-weight="700">LeetCode</text>
+      <text x="413" y="183" fill="#8fa3c0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11">Problem solving · DSA</text>
+      <path d="M572 162l7 5-7 5" fill="none" stroke="#60a5fa" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </a>
+
+  <!-- LinkedIn -->
+  <a href="https://linkedin.com/in/Arham43-ops" target="_blank" rel="noopener noreferrer"
+     aria-label="Visit Arham on LinkedIn">
+    <g>
+      <rect x="626" y="132" width="260" height="70" rx="13" fill="#101d33" stroke="#29466f"/>
+      <circle cx="663" cy="167" r="22" fill="#142d51"/>
+      <rect x="652" y="156" width="7" height="22" rx="1.5" fill="#60a5fa"/>
+      <circle cx="655.5" cy="150.5" r="3.5" fill="#60a5fa"/>
+      <path d="M664 178v-13c0-3 1.8-5 4.5-5s4.5 2 4.5 5v13M664 165v13" fill="none" stroke="#60a5fa" stroke-width="4" stroke-linecap="round"/>
+      <text x="699" y="163" fill="#f1f5f9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="16" font-weight="700">LinkedIn</text>
+      <text x="699" y="183" fill="#8fa3c0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11">Professional network</text>
+      <path d="M858 162l7 5-7 5" fill="none" stroke="#60a5fa" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </a>
+
+  <!-- Portfolio -->
+  <a href="https://stacklore.tech/" target="_blank" rel="noopener noreferrer"
+     aria-label="Visit Arham's portfolio">
+    <g>
+      <rect x="912" y="132" width="234" height="70" rx="13" fill="#101d33" stroke="#3b82f6" stroke-opacity=".75"/>
+      <circle cx="949" cy="167" r="22" fill="#142d51"/>
+      <circle cx="949" cy="167" r="13" fill="none" stroke="#60a5fa" stroke-width="1.8"/>
+      <path d="M936 167h26M949 154c4 4 5.5 8.3 5.5 13s-1.5 9-5.5 13c-4-4-5.5-8.3-5.5-13s1.5-9 5.5-13Z"
+            fill="none" stroke="#60a5fa" stroke-width="1.5"/>
+      <text x="985" y="163" fill="#f1f5f9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="16" font-weight="700">Portfolio</text>
+      <text x="985" y="183" fill="#8fa3c0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11">Stacklore.tech</text>
+      <path d="M1118 162l7 5-7 5" fill="none" stroke="#60a5fa" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </a>
+</svg>
